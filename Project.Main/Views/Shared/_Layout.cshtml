@@ -1,0 +1,41 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-background font-sans antialiased">
+    <nav class="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
+        <div class="container mx-auto flex h-14 items-center px-4">
+            
+            <div class="mr-8 flex items-center space-x-2">
+                <span class="hidden font-bold sm:inline-block text-slate-900">
+                    @* <img asp-append-version="true" src="~/logo.png" alt=".NET" width="50px"> *@
+                    .NET
+                </span>
+            </div>
+
+            <ul class="flex items-center space-x-6 text-sm font-medium">
+                <li>
+                    <a href="~/persons/index" class="transition-colors hover:text-slate-900 text-slate-600">
+                        Persons
+                    </a>
+                </li>
+            </ul>
+
+            <div class="flex flex-1 items-center justify-end space-x-2">
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto p-6">
+        @RenderBody()
+    </main>
+    
+    @RenderSection("scripts", false)
+</body>
+
+</html>
